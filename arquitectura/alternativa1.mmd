@@ -1,0 +1,20 @@
+flowchart TB
+    A[Sistema interno] --> B[Azure API Management]
+    B --> C[Azure Function]
+
+    C --> D[Data Lake / Blob Storage]
+    T[Tabla metas] --> H
+
+    S[Azure Data Factory<br/>Trigger cada hora] --> H
+    D --> H
+
+    H --> I[Feature Engineering]
+    I --> J[Azure ML Batch Endpoint]
+    J --> K[Predicción]
+
+    K --> L[Motor de reglas]
+    L --> M[Logic Apps<br/>Alertas]
+    K --> N[Power BI]
+
+
+    

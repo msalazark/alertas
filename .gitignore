@@ -1,0 +1,5 @@
+/venv
+/models
+notifier.env
+__pycache__/
+*.pyc

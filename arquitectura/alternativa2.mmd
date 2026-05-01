@@ -1,0 +1,19 @@
+flowchart TB
+    A[Web/App] --> B[Evento purchase]
+    B --> C[GTM Web]
+    C --> D[sGTM Cloud Run]
+
+    D --> E[Cloud Run Ingestion]
+    E --> F[BigQuery Raw]
+
+    T[Tabla metas] --> H
+    S[Cloud Scheduler] --> H
+    F --> H
+
+    H --> I[Feature Engineering]
+    I --> J[BigQuery ML]
+    J --> K[Predicción]
+
+    K --> L[Motor de reglas]
+    L --> M[Alertas]
+    K --> N[Looker Studio]

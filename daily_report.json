@@ -1,0 +1,187 @@
+{
+  "generated_at": "2026-05-01T10:28:14.541083",
+  "target_date": "2026-05-01",
+  "model_used": "LightGBM",
+  "models_loaded": [
+    "LightGBM",
+    "Prophet",
+    "Ridge"
+  ],
+  "forecast": [
+    {
+      "hour": 8,
+      "pred_leads": 8.9,
+      "ci_lower": 5.4,
+      "ci_upper": 12.4,
+      "pred_revenue": 1358.79
+    },
+    {
+      "hour": 9,
+      "pred_leads": 14.5,
+      "ci_lower": 11.0,
+      "ci_upper": 18.0,
+      "pred_revenue": 2215.77
+    },
+    {
+      "hour": 10,
+      "pred_leads": 17.4,
+      "ci_lower": 13.9,
+      "ci_upper": 20.9,
+      "pred_revenue": 2665.93
+    },
+    {
+      "hour": 11,
+      "pred_leads": 16.1,
+      "ci_lower": 12.6,
+      "ci_upper": 19.6,
+      "pred_revenue": 2461.47
+    },
+    {
+      "hour": 12,
+      "pred_leads": 10.6,
+      "ci_lower": 7.1,
+      "ci_upper": 14.1,
+      "pred_revenue": 1625.04
+    },
+    {
+      "hour": 13,
+      "pred_leads": 10.5,
+      "ci_lower": 7.0,
+      "ci_upper": 14.0,
+      "pred_revenue": 1604.82
+    },
+    {
+      "hour": 14,
+      "pred_leads": 11.4,
+      "ci_lower": 7.9,
+      "ci_upper": 14.9,
+      "pred_revenue": 1748.82
+    },
+    {
+      "hour": 15,
+      "pred_leads": 13.9,
+      "ci_lower": 10.4,
+      "ci_upper": 17.5,
+      "pred_revenue": 2134.23
+    },
+    {
+      "hour": 16,
+      "pred_leads": 14.0,
+      "ci_lower": 10.5,
+      "ci_upper": 17.5,
+      "pred_revenue": 2137.67
+    },
+    {
+      "hour": 17,
+      "pred_leads": 11.5,
+      "ci_lower": 8.0,
+      "ci_upper": 15.1,
+      "pred_revenue": 1765.3
+    },
+    {
+      "hour": 18,
+      "pred_leads": 11.7,
+      "ci_lower": 8.2,
+      "ci_upper": 15.2,
+      "pred_revenue": 1792.26
+    },
+    {
+      "hour": 19,
+      "pred_leads": 8.2,
+      "ci_lower": 4.7,
+      "ci_upper": 11.8,
+      "pred_revenue": 1259.89
+    },
+    {
+      "hour": 20,
+      "pred_leads": 3.4,
+      "ci_lower": 0.0,
+      "ci_upper": 6.9,
+      "pred_revenue": 514.86
+    }
+  ],
+  "totals": {
+    "pred_leads": 152.1,
+    "actual_leads": 155.0,
+    "pred_revenue": 23284.85,
+    "actual_revenue": 24567.99,
+    "deviation_leads_pct": 1.91
+  },
+  "alerts": [
+    {
+      "timestamp": "2026-05-01T09:00:00",
+      "level": "INFO",
+      "metric": "Leads",
+      "message": "Leads dentro del rango esperado.",
+      "actual": 17.0,
+      "forecast": 14.5,
+      "deviation_pct": 0.1724,
+      "hour": 9,
+      "action": ""
+    },
+    {
+      "timestamp": "2026-05-01T10:00:00",
+      "level": "OPPORTUNITY",
+      "metric": "Leads",
+      "message": "Leads superan el pron\u00f3stico. Momento para escalar inversi\u00f3n.",
+      "actual": 24.0,
+      "forecast": 17.4,
+      "deviation_pct": 0.3793,
+      "hour": 10,
+      "action": "Aumentar presupuesto en canales activos | Notificar al equipo de ventas"
+    },
+    {
+      "timestamp": "2026-05-01T14:00:00",
+      "level": "CRITICAL",
+      "metric": "Leads",
+      "message": "Leads muy por debajo del pron\u00f3stico. Revisar fuentes de tr\u00e1fico.",
+      "actual": 6.0,
+      "forecast": 11.4,
+      "deviation_pct": -0.4737,
+      "hour": 14,
+      "action": "Activar campa\u00f1a de respaldo | Revisar landing pages | Escalar a marketing"
+    },
+    {
+      "timestamp": "2026-05-01T15:00:00",
+      "level": "INFO",
+      "metric": "Leads",
+      "message": "Leads dentro del rango esperado.",
+      "actual": 15.0,
+      "forecast": 13.9,
+      "deviation_pct": 0.0791,
+      "hour": 15,
+      "action": ""
+    },
+    {
+      "timestamp": "2026-05-01T16:00:00",
+      "level": "WARNING",
+      "metric": "Leads",
+      "message": "Leads por debajo del pron\u00f3stico. Monitorear pr\u00f3xima hora.",
+      "actual": 11.0,
+      "forecast": 14.0,
+      "deviation_pct": -0.2143,
+      "hour": 16,
+      "action": "Revisar m\u00e9tricas de adquisici\u00f3n | Validar tracking"
+    },
+    {
+      "timestamp": "2026-05-01T20:00:00",
+      "level": "INFO",
+      "metric": "Leads",
+      "message": "Leads dentro del rango esperado.",
+      "actual": 4.0,
+      "forecast": 3.4,
+      "deviation_pct": 0.1765,
+      "hour": 20,
+      "action": ""
+    }
+  ],
+  "alerts_summary": {
+    "total": 6,
+    "by_level": {
+      "INFO": 3,
+      "WARNING": 1,
+      "CRITICAL": 1,
+      "OPPORTUNITY": 1
+    }
+  }
+}
